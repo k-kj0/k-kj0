@@ -1,25 +1,45 @@
-### Headline
-Full-stack & AI/ML Engineer | RAG, agents & dev tooling | Open Source 
+# # Hi, I'm an AI & backend engineer.
 
-### About/Bio
-I build tools that solve a specific, real problem — most recently a CLI + MCP server that scans codebases for Supabase's legacy API key deprecation, with every explanation grounded and cited against Supabase's own docs, not model guesswork.
+**AI and backend engineer | LLM evaluation, agents and developer tools**
 
-Open Source: opened PRs to Netflix/Metaflow (Windows compatibility fixes) and Microsoft/VS Code (Activity Bar theming). The VS Code PR is currently under review.
+I build AI tools and the checks that make their output trustworthy: regression tests for agents, verified retrieval and tools that cite their sources.
 
-**AI & Agents:** Built RAG pipelines, multi-provider LLM integration (Gemini + open-weight models via Groq), and agent tooling across several projects — see pinned repos below.
+## Start here
 
-**Background:** B.Tech CS + B.Sc Data Science & AI (IIT Guwahati, online) + CS50x. Google Gemini Ambassador — ran live workshops onboarding 100+ developers.
+| Project | What it does |
+|---|---|
+| [ReplayLens](https://github.com/k-kj0/replaylens) | Regression testing for AI agents: replays saved runs against a new prompt or model and compares outputs, tool calls, cost and latency. [Dashboard](https://k-kj0.github.io/replaylens/) |
+| [incident-iq](https://github.com/k-kj0/incident-iq) | FastAPI and PostgreSQL backend for root-cause analysis of error logs, plus demos for quote checking with citations and account matching. [Live v1](https://incident-iq-drab.vercel.app/dashboard) |
+| [supabase-migrate-doctor](https://github.com/k-kj0/supabase-migrate-doctor) | CLI and MCP server that finds legacy Supabase API keys, rates the risk and explains fixes with links to the docs. |
 
-Open to Software Engineering and AI Platform roles — Python, FastAPI, PostgreSQL, RAG systems.
+## More projects
 
-### What I did
-**supabase-migrate-doctor:** Built a CLI + MCP server that scans repos for Supabase's deprecated API keys, risk-scores each finding, and explains fixes grounded in Supabase's own migration docs with a citation on every answer. Detection logic verified against a labeled test set at 1.0 precision/recall.
+- [pg-lens](https://pr-lens-pi.vercel.app/): flags Postgres queries that may suit ClickHouse
+- [WizGame](https://github.com/k-kj0/wizgame): turns a Roblox game idea into a starting set of Lua scripts ([demo](https://wizgame-nine.vercel.app))
 
-**Netflix/Metaflow:** Multi-platform stability fix for timeout decorators used in production ML pipelines.
+## Skills
 
-**Investment/forecasting tooling (FinIQ / InflationIQ):** Personal projects exploring LLM-based commodity and portfolio forecasting — prototype stage, self-tested.
+- **AI:** RAG, LangGraph, MCP, agent evaluation, Gemini, Groq, OpenRouter
+- **Backend:** Python, FastAPI, TypeScript, Node.js, PostgreSQL, pgvector, Redis, Kafka
+- **Testing and delivery:** pytest, Jest, Vitest, Docker, Kubernetes, GitHub Actions
 
-**JPM Chase Engineering Simulation:** Implemented backend systems, JUnit testing, and financial data scaffolding.
+## Open-source pull requests (open, not yet merged)
+
+- ClickHouse: [float timeouts](https://github.com/ClickHouse/clickhouse-connect/pull/1247), [readonly session recovery](https://github.com/ClickHouse/clickhouse-connect/pull/1246)
+- LiteLLM: [Gemini logging fix](https://github.com/BerriAI/litellm/pull/51424)
+- Netflix Metaflow: [json.dumps fix](https://github.com/Netflix/metaflow/pull/3455)
+- VS Code: [batch feedback removal](https://github.com/microsoft/vscode/pull/350219), [activity bar theming](https://github.com/microsoft/vscode/pull/306087)
+- Google ADK docs: [control flow clarification](https://github.com/google/adk-docs/pull/2823)
+
+## About
+
+B.Tech in Computer Science, Amity University (2026). B.Sc in Data Science and AI, IIT Guwahati (online). Google Gemini Ambassador in 2026, teaching 100+ developers.
+
+Open to software engineering and AI roles.
+
+## Contact
+
+📧 kavya.kjais@gmail.com · [dev.to](https://dev.to/k-kj0)
 
 
 # 💻 Tech Stack:
